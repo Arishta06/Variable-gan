@@ -31,16 +31,18 @@ Large raw datasets and trained model checkpoints are excluded when exceeding Git
    cd variable-gan
    
 3. **Install dependencies**
-pip install -r requirements.txt
+   pip install -r requirements.txt
 
 4. **Prepare data and train**
-python check_variables.py
-python prepare_data.py
-python train_gan.py
+    python check_variables.py
+    python prepare_data.py
+    python train_gan.py
 
-For multivariate experiments:
-python prepare_multivariate.py
-python train_multivariate_gan.py
-python evaluate_gan.py
-python test_multivariate_gan.py
+5. **For multivariate experiments:**
+    python prepare_multivariate.py
+    python train_multivariate_gan.py
+    python evaluate_gan.py
+    python test_multivariate_gan.py
+
+   
 Developed by Arishta Jaiswal (Arishta06) as part of a Python and PyTorch machine learning portfolio.
