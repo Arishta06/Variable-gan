@@ -29,10 +29,11 @@ Large raw datasets and trained model checkpoints are excluded when exceeding Git
 1. **Clone the repository**
    git clone [https://github.com/Arishta06/variable-gan.git](https://github.com/Arishta06/variable-gan.git)
    cd variable-gan
-2. Install dependencies
+   
+3. **Install dependencies**
 pip install -r requirements.txt
 
-4. Prepare data and train
+4. **Prepare data and train**
 python check_variables.py
 python prepare_data.py
 python train_gan.py
