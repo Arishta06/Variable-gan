@@ -30,17 +30,18 @@ Large raw datasets and trained model checkpoints are excluded when exceeding Git
    git clone [https://github.com/Arishta06/variable-gan.git](https://github.com/Arishta06/variable-gan.git)
    cd variable-gan
    
-3. **Install dependencies**
+2. **Install dependencies**
+   ```bash
    pip install -r requirements.txt
 
-4. **Prepare data and train**
-   bash
+3. **Prepare data and train**
+   ```bash
     python check_variables.py
     python prepare_data.py
     python train_gan.py
 
-5. **For multivariate experiments:**
-   bash
+4. **For multivariate experiments:**
+   ```bash
     python prepare_multivariate.py
     python train_multivariate_gan.py
     python evaluate_gan.py
