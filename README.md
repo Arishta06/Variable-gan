@@ -1,0 +1,32 @@
+# Variable GAN (PyTorch)
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/Framework-PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![Deep Learning](https://img.shields.io/badge/Model-GAN-0A66C2)
+![Domain](https://img.shields.io/badge/Domain-Meteorological%20%26%20Climate%20ML-2E8B57)
+
+A **PyTorch Generative Adversarial Network (GAN)** project designed for modeling and generating atmospheric/meteorological variables across spatial or feature grids.
+
+## Overview
+Multi-variable meteorological data involves complex relationships across atmospheric fields and spatial dimensions. This repository implements a GAN workflow in PyTorch to train generator and discriminator networks, evaluate generated outputs, and visualize variable behavior.
+
+## Key Features
+- **Adversarial Training Pipeline:** Trains Generator and Discriminator networks in PyTorch to model target variable distributions and spatial patterns.
+- **Configurable Experiment Setup:** Supports adjusting training hyperparameters, loss terms, and input/output paths cleanly.
+- **Evaluation & Visualization:** Generates comparison plots and diagnostic outputs to inspect convergence and variable fidelity.
+
+## Tech Stack
+- **Language:** Python
+- **Deep Learning:** PyTorch
+- **Data & Scientific Computing:** NumPy, Pandas, SciPy *(as applicable)*
+- **Visualization:** Matplotlib
+
+## Dataset & Weights Notes
+Large raw datasets and trained model checkpoints are excluded when exceeding GitHub's 25 MB file size limit. Place required data files locally and update paths in your configuration or script before running.
+
+## Quick Start
+
+1. **Clone the repository**
+   ```bash
+   git clone [https://github.com/Arishta06/variable-gan.git](https://github.com/Arishta06/variable-gan.git)
+   cd variable-gan
